@@ -1,4 +1,4 @@
-# vibe drafting
+# Vibe Drafting
 
 > **Vibe Drafting** — designers describe, AI drafts.
 > The design counterpart to Vibe Coding (Karpathy, 2025).
@@ -24,14 +24,14 @@ authoring. We're betting the same model collapses across drafting:
 > family parameters — rather than thinking about the design itself — Vibe
 > Drafting applies.
 
-A deliberately non-adjacent sample of where this shape shows up:
+A sample, from our current work outward:
 
+- **Spatial layouts** (rooms, public spaces, retail floors) — designers think in experience, author in furniture, fixtures, and alignment
 - **Game level layouts** — designers think in flow & encounter, author in tiles & nav-meshes
 - **UI wireframes** — designers think in user-journey, author in pixel-perfect alignment
 - **Theatrical / event lighting plans** — designers think in mood & cue, author in fixture-by-fixture rigging
 - **Mechanical drawings** — engineers think in tolerance & function, author in dimensions & projections
 - **Electrical schematics** — engineers think in circuit logic, author in symbol placement & routing
-- **Spatial layouts** (rooms, public spaces, retail floors) — designers think in experience, author in furniture, fixtures, and alignment
 
 The structural commonality: **intent compresses to a few sentences; production
 expands to thousands of clicks**.
