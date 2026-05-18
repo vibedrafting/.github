@@ -1,4 +1,4 @@
-# vibedrafting
+# vibe drafting
 
 > AI-driven BIM platform. Universal runtime for plugin-based BIM domain workflows.
 
