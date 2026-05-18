@@ -59,8 +59,8 @@ lets each domain's experts ship the rest.**
 | Repo | Status | Role in the thesis |
 |---|---|---|
 | [`bimcanvas`](https://github.com/vibedrafting/bimcanvas) | private alpha | Flagship runtime — our first take at the universal core |
-| [`create-bimcanvas-plugin`](https://github.com/vibedrafting/create-bimcanvas-plugin) | public template | Scaffold for authoring your own domain plugin |
-| [`bimcanvas-plugin-indoor-layout`](https://github.com/vibedrafting/bimcanvas-plugin-indoor-layout) | private | First reference plugin — proves the plugin model end-to-end |
+| [`bimcanvas-plugin-template`](https://github.com/vibedrafting/bimcanvas-plugin-template) | public template | Scaffold for authoring your own domain plugin |
+| [`bimcanvas-plugin-interior-layout`](https://github.com/vibedrafting/bimcanvas-plugin-interior-layout) | private | First reference plugin — proves the plugin model end-to-end |
 
 ---
 
